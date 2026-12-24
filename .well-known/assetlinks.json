@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ersik001002.bmo",
+        "sha256_cert_fingerprints": ["60:A5:AB:4A:66:5C:A1:F0:8A:38:CE:EC:95:68:7F:88:08:6C:01:DB:F6:92:F5:6C:B0:A0:05:8D:F3:03:AF:88"]
+      }
+    }]
