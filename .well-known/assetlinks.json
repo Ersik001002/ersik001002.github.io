@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.ersik001002.bmo",
-        "sha256_cert_fingerprints": ["93:CE:F8:7C:72:3C:57:B3:1A:3A:62:D4:63:D3:7E:4C:A3:3C:47:49:49:06:2D:C2:B2:3F:8F:A8:DA:12:3C:30"]
-      }
-    }]
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "io.github.ersik001002.bmo",
+   "sha256_cert_fingerprints": [
+    "93:CE:F8:7C:72:3C:57:B3:1A:3A:62:D4:63:D3:7E:4C:A3:3C:47:49:49:06:2D:C2:B2:3F:8F:A8:DA:12:3C:30"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "io.github.ersik001002.bmo2",
+   "sha256_cert_fingerprints": [
+    "E5:DD:E0:7A:64:95:6E:FD:29:FF:9C:56:88:8C:BB:1C:0F:A3:3D:51:E0:3B:5D:07:5B:02:27:42:DA:E3:89:EE"
+   ]
+  }
+ }
+]
