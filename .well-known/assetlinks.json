@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.ersik001002.bmo",
-        "sha256_cert_fingerprints": ["60:A5:AB:4A:66:5C:A1:F0:8A:38:CE:EC:95:68:7F:88:08:6C:01:DB:F6:92:F5:6C:B0:A0:05:8D:F3:03:AF:88"]
+        "sha256_cert_fingerprints": ["93:CE:F8:7C:72:3C:57:B3:1A:3A:62:D4:63:D3:7E:4C:A3:3C:47:49:49:06:2D:C2:B2:3F:8F:A8:DA:12:3C:30"]
       }
     }]
